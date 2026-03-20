@@ -1,14 +1,14 @@
-[00:00:27.696] Server  LOG     ✓ Ready in 16.7s
-[00:00:30.989] Server  LOG     ○ Compiling proxy ...
-[00:00:40.100] Server  LOG     ○ Compiling / ...
-[00:01:29.152] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:31.246] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
-[00:01:31.246] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
-[00:03:19.201] Server  LOG     ○ Compiling /dashboard ...
-[00:04:01.227] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:03.024] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
-[00:04:03.024] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
-[00:04:03.024] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+[00:00:49.886] Server  LOG     ✓ Ready in 43.8s
+[00:00:55.192] Server  LOG     ○ Compiling proxy ...
+[00:01:07.595] Server  LOG     ○ Compiling / ...
+[00:01:43.309] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:44.392] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+[00:01:44.392] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
+[00:01:52.915] Server  LOG     ○ Compiling /dashboard ...
+[00:02:46.992] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:47.035] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+[00:02:47.035] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
+[00:02:47.035] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -25,178 +25,356 @@ https://react.dev/link/hydration-mismatch
       <RouterTelemetry>
       <ClerkJSScript>
       <DashBoardMain initialView="overview">
-        <div className="mx-auto fl...">
+        <div className="flex h-screen">
           <Sidebar>
           <Dashboard activeView="overview">
             <div className="flex flex-1">
-              <div className="flex h-ful...">
-                <div className="flex-1 h-full">
-                  <CommandCenter>
-                    <div className="flex flex-...">
-                      <SystemStatusBar>
-                      <div className="flex-1 ove...">
-                        <div className="max-w-[160...">
-                          <div>
-                          ...
-                            <div className="flex items...">
-                              ...
-                                <SwitchProvider scope={undefined} checked={true} disabled={undefined}>
-                                  <Primitive.button type="button" role="switch" aria-checked={true} ...>
-                                    <button
-                                      type="button"
-                                      role="switch"
-                                      aria-checked={true}
-                                      aria-required={undefined}
-                                      data-state="checked"
-                                      data-disabled={undefined}
-                                      disabled={undefined}
-                                      value="on"
-                                      data-slot="switch"
-                                      data-size="default"
-                                      className="peer data-[state=checked]:bg-primary data-[state=unchecked]:bg-input ..."
-                                      onClick={function handleEvent}
-                                      ref={function}
--                                     fdprocessedid="6jxfczi"
-                                    >
-                                  ...
-                              ...
-                                <SwitchProvider scope={undefined} checked={false} disabled={undefined}>
-                                  <Primitive.button type="button" role="switch" aria-checked={false} ...>
-                                    <button
-                                      type="button"
-                                      role="switch"
-                                      aria-checked={false}
-                                      aria-required={undefined}
-                                      data-state="unchecked"
-                                      data-disabled={undefined}
-                                      disabled={undefined}
-                                      value="on"
-                                      data-slot="switch"
-                                      data-size="default"
-                                      className="peer data-[state=checked]:bg-primary data-[state=unchecked]:bg-input ..."
-                                      onClick={function handleEvent}
-                                      ref={function}
--                                     fdprocessedid="ri9ry"
-                                    >
-                                  ...
-                              ...
-                                <SwitchProvider scope={undefined} checked={false} disabled={undefined}>
-                                  <Primitive.button type="button" role="switch" aria-checked={false} ...>
-                                    <button
-                                      type="button"
-                                      role="switch"
-                                      aria-checked={false}
-                                      aria-required={undefined}
-                                      data-state="unchecked"
-                                      data-disabled={undefined}
-                                      disabled={undefined}
-                                      value="on"
-                                      data-slot="switch"
-                                      data-size="default"
-                                      className="peer data-[state=checked]:bg-primary data-[state=unchecked]:bg-input ..."
-                                      onClick={function handleEvent}
-                                      ref={function}
--                                     fdprocessedid="ly6iu9"
-                                    >
-                                  ...
-                          ...
-                            <div className="bg-[#11152...">
-                              <div>
-                              <div className="grid grid-...">
-                                <ControlButton label="Arm" icon={{...}} variant="warning">
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="2a0xe"
-                                  >
-                                <ControlButton label="Takeoff" icon={{...}} variant="success">
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="s18qu"
-                                  >
-                                <ControlButton label="Land" icon={{...}} variant="warning">
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="xob7aq"
-                                  >
-                                <ControlButton label="Return Home" icon={{...}}>
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="6yqo1e"
-                                  >
-                                <ControlButton label="Start Mission" icon={{...}} variant="success">
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="tuvtq"
-                                  >
-                                <ControlButton label="Pause" icon={{...}}>
-                                  <button
-                                    className="group flex flex-col items-center justify-center p-4 rounded-lg border t..."
--                                   fdprocessedid="zdvajo"
-                                  >
-                                <div className="col-span-2...">
-                                  <button
-                                    className="w-full max-w-[200px] aspect-square lg:aspect-auto lg:h-full bg-red-600/..."
--                                   fdprocessedid="stjh2l"
-                                  >
-                          ...
-                      <div className="bg-[#090c1...">
-                        <div>
-                        <div className="opacity-50">
-+                         2026-03-05T15:02:27.763Z
--                         2026-03-05T15:02:20.645Z
-                          ...
-
-[00:04:06.598] Server  LOG     ○ Compiling /api/community ...
-[00:04:33.551] Server  ERROR   Community Agent Error: Error: querySrv ECONNREFUSED _mongodb._tcp.agrosentry.yfc35qp.mongodb.net
-[00:04:33.939] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
-[00:04:34.487] Browser ERROR   Community Fetch Error: {}
-[00:04:40.073] Browser ERROR   Community Fetch Error: {}
-[00:09:10.449] Server  ERROR   Community Agent Error: Error: querySrv ECONNREFUSED _mongodb._tcp.agrosentry.yfc35qp.mongodb.net
-[00:09:10.607] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:09:10.608] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
-[00:09:10.608] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
-[00:09:10.608] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
-
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
-
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
-
-https://react.dev/link/hydration-mismatch
-
-  ...
-    <__experimental_CheckoutProvider value={undefined}>
-      <RouterTelemetry>
-      <ClerkJSScript>
-      <DashBoardMain initialView="overview">
-        <div className="mx-auto fl...">
-          <Sidebar>
-          <Dashboard activeView="overview">
-            <div className="flex flex-1">
-              <div className="flex h-ful...">
-                <div className="flex-1 h-full">
-                  <CommandCenter>
-                    <div className="flex flex-...">
-                      <SystemStatusBar>
+              <div className="flex flex-...">
+                <CommandCenter>
+                  <div className="flex flex-...">
+                    <SystemStatusBar>
+                    <div>
+                    <div className="bg-[#090c1...">
                       <div>
-                      <div className="bg-[#090c1...">
-                        <div>
-                        <div className="opacity-50">
-+                         2026-03-05T15:07:36.041Z
--                         2026-03-05T15:07:31.817Z
-                          ...
+                      <div className="opacity-50">
++                       2026-03-20T17:18:27.079Z
+-                       2026-03-20T17:18:21.578Z
+                        ...
 
-[00:09:10.807] Browser ERROR   Community Fetch Error: {}
-[00:09:10.918] Server  ERROR   Community Agent Error: Error: querySrv ECONNREFUSED _mongodb._tcp.agrosentry.yfc35qp.mongodb.net
-[00:09:11.319] Browser ERROR   Community Fetch Error: {}
-[00:19:19.976] Server  LOG     ○ Compiling /_not-found ...
-[00:19:57.357] Browser ERROR   Failed to fetch waypoints {}
-[00:19:57.357] Browser ERROR   Failed to fetch waypoints {}
-[00:24:45.171] Browser ERROR   Failed to fetch waypoints {}
-[00:24:45.330] Browser ERROR   Failed to fetch waypoints {}
-[00:24:52.437] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:24:52.984] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
-[00:24:52.984] Browser WARN    Clerk: The prop "afterSignInUrl" is deprecated and should be replaced with the new "fallbackRedirectUrl" or "forceRedirectUrl" props instead. Learn more: https://clerk.com/docs/guides/custom-redirects#redirect-url-props
+[00:02:49.321] Server  LOG     ○ Compiling /api/community ...
+[00:02:51.318] Browser ERROR   AI error: {}
+[00:02:51.318] Browser ERROR   AI error: {}
+[00:02:51.318] Browser ERROR   AI error: {}
+[00:02:51.318] Browser ERROR   AI error: {}
+[00:02:51.318] Browser ERROR   AI error: {}
+[00:02:51.319] Browser ERROR   AI error: {}
+[00:02:51.319] Browser ERROR   AI error: {}
+[00:02:52.525] Browser ERROR   AI error: {}
+[00:02:53.137] Browser ERROR   AI error: {}
+[00:02:54.444] Browser ERROR   AI error: {}
+[00:02:55.042] Browser ERROR   AI error: {}
+[00:02:56.076] Browser ERROR   AI error: {}
+[00:03:06.556] Browser ERROR   AI error: {}
+[00:03:06.557] Browser ERROR   AI error: {}
+[00:03:06.558] Browser ERROR   AI error: {}
+[00:03:06.558] Browser ERROR   AI error: {}
+[00:03:06.558] Browser ERROR   AI error: {}
+[00:03:06.561] Browser ERROR   AI error: {}
+[00:03:06.561] Browser ERROR   AI error: {}
+[00:03:06.561] Browser ERROR   AI error: {}
+[00:03:06.562] Browser ERROR   AI error: {}
+[00:03:06.562] Browser ERROR   AI error: {}
+[00:03:06.645] Server  ERROR   Community Agent Error: Error: querySrv ECONNREFUSED _mongodb._tcp.agrosentry.yfc35qp.mongodb.net
+[00:03:07.534] Browser ERROR   AI error: {}
+[00:03:07.565] Server  ERROR   Community Agent Error: Error: querySrv ECONNREFUSED _mongodb._tcp.agrosentry.yfc35qp.mongodb.net
+[00:03:07.998] Browser ERROR   AI error: {}
+[00:03:08.952] Browser ERROR   AI error: {}
+[00:03:10.004] Browser ERROR   AI error: {}
+[00:03:10.989] Browser ERROR   AI error: {}
+[00:03:11.997] Browser ERROR   AI error: {}
+[00:03:13.001] Browser ERROR   AI error: {}
+[00:03:13.988] Browser ERROR   AI error: {}
+[00:03:14.970] Browser ERROR   AI error: {}
+[00:03:15.986] Browser ERROR   AI error: {}
+[00:03:16.962] Browser ERROR   AI error: {}
+[00:03:18.014] Browser ERROR   AI error: {}
+[00:03:18.966] Browser ERROR   AI error: {}
+[00:03:19.991] Browser ERROR   AI error: {}
+[00:03:20.991] Browser ERROR   AI error: {}
+[00:03:21.991] Browser ERROR   AI error: {}
+[00:03:22.976] Browser ERROR   AI error: {}
+[00:03:24.006] Browser ERROR   AI error: {}
+[00:03:25.008] Browser ERROR   AI error: {}
+[00:03:25.993] Browser ERROR   AI error: {}
+[00:03:27.138] Browser ERROR   AI error: {}
+[00:03:28.504] Browser ERROR   AI error: {}
+[00:03:28.991] Browser ERROR   AI error: {}
+[00:03:30.015] Browser ERROR   AI error: {}
+[00:03:30.964] Browser ERROR   AI error: {}
+[00:03:32.029] Browser ERROR   AI error: {}
+[00:03:32.980] Browser ERROR   AI error: {}
+[00:03:34.186] Browser ERROR   AI error: {}
+[00:03:34.978] Browser ERROR   AI error: {}
+[00:03:36.009] Browser ERROR   AI error: {}
+[00:03:36.959] Browser ERROR   AI error: {}
+[00:03:37.985] Browser ERROR   AI error: {}
+[00:03:38.966] Browser ERROR   AI error: {}
+[00:03:40.027] Browser ERROR   AI error: {}
+[00:03:41.007] Browser ERROR   AI error: {}
+[00:03:42.032] Browser ERROR   AI error: {}
+[00:03:42.948] Browser ERROR   AI error: {}
+[00:03:43.983] Browser ERROR   AI error: {}
+[00:03:44.955] Browser ERROR   AI error: {}
+[00:03:46.146] Browser ERROR   AI error: {}
+[00:03:46.988] Browser ERROR   AI error: {}
+[00:03:48.065] Browser ERROR   AI error: {}
+[00:03:48.971] Browser ERROR   AI error: {}
+[00:03:50.076] Browser ERROR   AI error: {}
+[00:03:50.981] Browser ERROR   AI error: {}
+[00:03:52.226] Browser ERROR   AI error: {}
+[00:03:53.044] Browser ERROR   AI error: {}
+[00:03:54.032] Browser ERROR   AI error: {}
+[00:03:55.063] Browser ERROR   AI error: {}
+[00:03:56.813] Browser ERROR   AI error: {}
+[00:04:04.658] Browser ERROR   AI error: {}
+[00:04:04.659] Browser ERROR   AI error: {}
+[00:04:04.660] Browser ERROR   AI error: {}
+[00:04:04.661] Browser ERROR   AI error: {}
+[00:04:04.662] Browser ERROR   AI error: {}
+[00:04:04.662] Browser ERROR   AI error: {}
+[00:04:04.663] Browser ERROR   AI error: {}
+[00:04:04.663] Browser ERROR   AI error: {}
+[00:04:28.842] Browser ERROR   AI error: {}
+[00:04:28.842] Browser ERROR   AI error: {}
+[00:04:28.844] Browser ERROR   AI error: {}
+[00:04:28.844] Browser ERROR   AI error: {}
+[00:04:28.845] Browser ERROR   AI error: {}
+[00:04:28.845] Browser ERROR   AI error: {}
+[00:04:28.845] Browser ERROR   AI error: {}
+[00:04:28.846] Browser ERROR   AI error: {}
+[00:04:28.846] Browser ERROR   AI error: {}
+[00:04:28.846] Browser ERROR   AI error: {}
+[00:04:28.846] Browser ERROR   AI error: {}
+[00:04:28.858] Browser ERROR   AI error: {}
+[00:04:28.859] Browser ERROR   AI error: {}
+[00:04:28.860] Browser ERROR   AI error: {}
+[00:04:28.860] Browser ERROR   AI error: {}
+[00:04:28.860] Browser ERROR   AI error: {}
+[00:04:28.861] Browser ERROR   AI error: {}
+[00:04:28.861] Browser ERROR   AI error: {}
+[00:04:28.861] Browser ERROR   AI error: {}
+[00:04:28.862] Browser ERROR   AI error: {}
+[00:04:28.862] Browser ERROR   AI error: {}
+[00:04:28.862] Browser ERROR   AI error: {}
+[00:04:28.862] Browser ERROR   AI error: {}
+[00:04:28.863] Browser ERROR   AI error: {}
+[00:04:29.247] Browser ERROR   AI error: {}
+[00:04:30.607] Browser ERROR   AI error: {}
+[00:04:33.659] Browser ERROR   AI error: {}
+[00:04:33.679] Browser ERROR   AI error: {}
+[00:04:33.680] Browser ERROR   AI error: {}
+[00:04:34.765] Browser ERROR   AI error: {}
+[00:04:35.146] Browser ERROR   AI error: {}
+[00:04:36.162] Browser ERROR   AI error: {}
+[00:04:37.027] Browser ERROR   AI error: {}
+[00:04:38.015] Browser ERROR   AI error: {}
+[00:04:38.953] Browser ERROR   AI error: {}
+[00:04:40.117] Browser ERROR   AI error: {}
+[00:04:40.971] Browser ERROR   AI error: {}
+[00:04:42.053] Browser ERROR   AI error: {}
+[00:04:42.979] Browser ERROR   AI error: {}
+[00:04:44.014] Browser ERROR   AI error: {}
+[00:04:44.961] Browser ERROR   AI error: {}
+[00:04:45.980] Browser ERROR   AI error: {}
+[00:04:46.960] Browser ERROR   AI error: {}
+[00:04:48.018] Browser ERROR   AI error: {}
+[00:04:48.969] Browser ERROR   AI error: {}
+[00:04:51.550] Browser ERROR   AI error: {}
+[00:04:52.095] Browser ERROR   AI error: {}
+[00:04:52.996] Browser ERROR   AI error: {}
+[00:04:54.496] Browser ERROR   AI error: {}
+[00:04:55.511] Browser ERROR   AI error: {}
+[00:04:55.952] Browser ERROR   AI error: {}
+[00:04:57.541] Browser ERROR   AI error: {}
+[00:04:58.052] Browser ERROR   AI error: {}
+[00:04:58.980] Browser ERROR   AI error: {}
+[00:05:00.453] Browser ERROR   AI error: {}
+[00:05:01.727] Browser ERROR   AI error: {}
+[00:05:02.199] Browser ERROR   AI error: {}
+[00:05:03.053] Browser ERROR   AI error: {}
+[00:05:04.024] Browser ERROR   AI error: {}
+[00:05:05.031] Browser ERROR   AI error: {}
+[00:05:05.959] Browser ERROR   AI error: {}
+[00:05:07.390] Browser ERROR   AI error: {}
+[00:05:08.047] Browser ERROR   AI error: {}
+[00:05:09.067] Browser ERROR   AI error: {}
+[00:05:17.286] Browser ERROR   AI error: {}
+[00:05:17.286] Browser ERROR   AI error: {}
+[00:05:17.395] Browser ERROR   AI error: {}
+[00:05:18.297] Browser ERROR   AI error: {}
+[00:05:20.059] Browser ERROR   AI error: {}
+[00:05:20.358] Browser ERROR   AI error: {}
+[00:05:20.983] Browser ERROR   AI error: {}
+[00:05:21.964] Browser ERROR   AI error: {}
+[00:05:23.055] Browser ERROR   AI error: {}
+[00:05:23.956] Browser ERROR   AI error: {}
+[00:05:25.011] Browser ERROR   AI error: {}
+[00:05:26.536] Browser ERROR   AI error: {}
+[00:05:27.081] Browser ERROR   AI error: {}
+[00:05:28.347] Browser ERROR   AI error: {}
+[00:05:28.964] Browser ERROR   AI error: {}
+[00:05:30.222] Browser ERROR   AI error: {}
+[00:05:31.061] Browser ERROR   AI error: {}
+[00:05:31.981] Browser ERROR   AI error: {}
+[00:05:32.964] Browser ERROR   AI error: {}
+[00:05:34.002] Browser ERROR   AI error: {}
+[00:05:35.017] Browser ERROR   AI error: {}
+[00:05:36.967] Browser ERROR   AI error: {}
+[00:05:37.352] Browser ERROR   AI error: {}
+[00:05:38.299] Browser ERROR   AI error: {}
+[00:05:39.000] Browser ERROR   AI error: {}
+[00:05:40.020] Browser ERROR   AI error: {}
+[00:05:40.997] Browser ERROR   AI error: {}
+[00:05:41.989] Browser ERROR   AI error: {}
+[00:05:43.002] Browser ERROR   AI error: {}
+[00:05:43.965] Browser ERROR   AI error: {}
+[00:05:45.048] Browser ERROR   AI error: {}
+[00:05:46.488] Browser ERROR   AI error: {}
+[00:05:47.317] Browser ERROR   AI error: {}
+[00:05:48.151] Browser ERROR   AI error: {}
+[00:05:49.282] Browser ERROR   AI error: {}
+[00:05:50.053] Browser ERROR   AI error: {}
+[00:05:50.984] Browser ERROR   AI error: {}
+[00:05:52.038] Browser ERROR   AI error: {}
+[00:05:52.970] Browser ERROR   AI error: {}
+[00:05:53.981] Browser ERROR   AI error: {}
+[00:05:54.989] Browser ERROR   AI error: {}
+[00:05:56.175] Browser ERROR   AI error: {}
+[00:05:57.133] Browser ERROR   AI error: {}
+[00:05:57.985] Browser ERROR   AI error: {}
+[00:05:59.085] Browser ERROR   AI error: {}
+[00:06:00.028] Browser ERROR   AI error: {}
+[00:06:01.450] Browser ERROR   AI error: {}
+[00:06:02.110] Browser ERROR   AI error: {}
+[00:06:02.990] Browser ERROR   AI error: {}
+[00:06:03.977] Browser ERROR   AI error: {}
+[00:06:05.085] Browser ERROR   AI error: {}
+[00:06:05.973] Browser ERROR   AI error: {}
+[00:06:06.968] Browser ERROR   AI error: {}
+[00:06:08.008] Browser ERROR   AI error: {}
+[00:06:08.987] Browser ERROR   AI error: {}
+[00:06:10.019] Browser ERROR   AI error: {}
+[00:06:11.007] Browser ERROR   AI error: {}
+[00:06:11.973] Browser ERROR   AI error: {}
+[00:06:12.989] Browser ERROR   AI error: {}
+[00:06:14.717] Browser ERROR   AI error: {}
+[00:06:15.050] Browser ERROR   AI error: {}
+[00:06:15.963] Browser ERROR   AI error: {}
+[00:06:16.990] Browser ERROR   AI error: {}
+[00:06:18.351] Browser ERROR   AI error: {}
+[00:06:19.060] Browser ERROR   AI error: {}
+[00:06:19.973] Browser ERROR   AI error: {}
+[00:06:20.966] Browser ERROR   AI error: {}
+[00:06:21.965] Browser ERROR   AI error: {}
+[00:06:22.970] Browser ERROR   AI error: {}
+[00:06:23.966] Browser ERROR   AI error: {}
+[00:06:25.818] Browser ERROR   AI error: {}
+[00:06:26.120] Browser ERROR   AI error: {}
+[00:06:27.044] Browser ERROR   AI error: {}
+[00:06:28.082] Browser ERROR   AI error: {}
+[00:06:29.014] Browser ERROR   AI error: {}
+[00:06:30.006] Browser ERROR   AI error: {}
+[00:06:30.971] Browser ERROR   AI error: {}
+[00:06:31.973] Browser ERROR   AI error: {}
+[00:06:32.965] Browser ERROR   AI error: {}
+[00:06:34.019] Browser ERROR   AI error: {}
+[00:06:34.987] Browser ERROR   AI error: {}
+[00:06:35.986] Browser ERROR   AI error: {}
+[00:06:38.236] Browser ERROR   AI error: {}
+[00:06:38.414] Browser ERROR   AI error: {}
+[00:06:38.999] Browser ERROR   AI error: {}
+[00:06:40.230] Browser ERROR   AI error: {}
+[00:06:40.958] Browser ERROR   AI error: {}
+[00:06:41.961] Browser ERROR   AI error: {}
+[00:06:43.070] Browser ERROR   AI error: {}
+[00:06:44.203] Browser ERROR   AI error: {}
+[00:06:44.951] Browser ERROR   AI error: {}
+[00:06:45.951] Browser ERROR   AI error: {}
+[00:06:47.085] Browser ERROR   AI error: {}
+[00:06:47.959] Browser ERROR   AI error: {}
+[00:06:48.958] Browser ERROR   AI error: {}
+[00:06:49.973] Browser ERROR   AI error: {}
+[00:06:51.224] Browser ERROR   AI error: {}
+[00:06:51.951] Browser ERROR   AI error: {}
+[00:06:52.958] Browser ERROR   AI error: {}
+[00:06:53.977] Browser ERROR   AI error: {}
+[00:06:55.067] Browser ERROR   AI error: {}
+[00:06:56.034] Browser ERROR   AI error: {}
+[00:06:56.973] Browser ERROR   AI error: {}
+[00:06:57.954] Browser ERROR   AI error: {}
+[00:06:58.991] Browser ERROR   AI error: {}
+[00:07:00.140] Browser ERROR   AI error: {}
+[00:07:01.043] Browser ERROR   AI error: {}
+[00:07:01.969] Browser ERROR   AI error: {}
+[00:07:02.988] Browser ERROR   AI error: {}
+[00:07:04.071] Browser ERROR   AI error: {}
+[00:07:06.040] Browser ERROR   AI error: {}
+[00:07:06.548] Browser ERROR   AI error: {}
+[00:07:07.954] Browser ERROR   AI error: {}
+[00:07:08.205] Browser ERROR   AI error: {}
+[00:07:08.983] Browser ERROR   AI error: {}
+[00:07:10.003] Browser ERROR   AI error: {}
+[00:07:10.958] Browser ERROR   AI error: {}
+[00:07:11.959] Browser ERROR   AI error: {}
+[00:07:15.293] Browser ERROR   AI error: {}
+[00:07:15.439] Browser ERROR   AI error: {}
+[00:07:15.968] Browser ERROR   AI error: {}
+[00:07:18.008] Browser ERROR   AI error: {}
+[00:07:18.994] Browser ERROR   AI error: {}
+[00:07:19.989] Browser ERROR   AI error: {}
+[00:07:20.989] Browser ERROR   AI error: {}
+[00:07:22.075] Browser ERROR   AI error: {}
+[00:07:22.988] Browser ERROR   AI error: {}
+[00:07:23.990] Browser ERROR   AI error: {}
+[00:07:24.988] Browser ERROR   AI error: {}
+[00:07:26.078] Browser ERROR   AI error: {}
+[00:07:27.194] Browser ERROR   AI error: {}
+[00:07:27.994] Browser ERROR   AI error: {}
+[00:07:28.990] Browser ERROR   AI error: {}
+[00:07:29.994] Browser ERROR   AI error: {}
+[00:07:30.992] Browser ERROR   AI error: {}
+[00:07:32.004] Browser ERROR   AI error: {}
+[00:07:32.989] Browser ERROR   AI error: {}
+[00:07:33.994] Browser ERROR   AI error: {}
+[00:07:34.989] Browser ERROR   AI error: {}
+[00:07:35.992] Browser ERROR   AI error: {}
+[00:07:36.994] Browser ERROR   AI error: {}
+[00:07:37.991] Browser ERROR   AI error: {}
+[00:07:38.999] Browser ERROR   AI error: {}
+[00:07:40.202] Browser ERROR   AI error: {}
+[00:07:41.000] Browser ERROR   AI error: {}
+[00:07:41.989] Browser ERROR   AI error: {}
+[00:07:42.989] Browser ERROR   AI error: {}
+[00:07:44.048] Browser ERROR   AI error: {}
+[00:07:45.003] Browser ERROR   AI error: {}
+[00:07:46.015] Browser ERROR   AI error: {}
+[00:07:46.995] Browser ERROR   AI error: {}
+[00:07:47.996] Browser ERROR   AI error: {}
+[00:07:48.993] Browser ERROR   AI error: {}
+[00:07:49.995] Browser ERROR   AI error: {}
+[00:07:51.012] Browser ERROR   AI error: {}
+[00:07:52.071] Browser ERROR   AI error: {}
+[00:07:53.385] Browser ERROR   AI error: {}
+[00:07:53.991] Browser ERROR   AI error: {}
+[00:07:55.034] Browser ERROR   AI error: {}
+[00:07:55.991] Browser ERROR   AI error: {}
+[00:07:56.998] Browser ERROR   AI error: {}
+[00:07:57.989] Browser ERROR   AI error: {}
+[00:07:58.994] Browser ERROR   AI error: {}
+[00:07:59.991] Browser ERROR   AI error: {}
+[00:08:00.990] Browser ERROR   AI error: {}
+[00:08:01.990] Browser ERROR   AI error: {}
+[00:08:02.990] Browser ERROR   AI error: {}
+[00:08:04.512] Browser ERROR   AI error: {}
+[00:08:06.834] Browser ERROR   AI error: {}
+[00:08:06.834] Browser ERROR   AI error: {}
+[00:08:07.992] Browser ERROR   AI error: {}
+[00:08:08.995] Browser ERROR   AI error: {}
+[00:08:09.989] Browser ERROR   AI error: {}
+[00:08:10.995] Browser ERROR   AI error: {}
+[00:08:12.065] Browser ERROR   AI error: {}
+[00:08:12.988] Browser ERROR   AI error: {}
+[00:08:13.989] Browser ERROR   AI error: {}
+[00:08:14.993] Browser ERROR   AI error: {}
+[00:08:15.991] Browser ERROR   AI error: {}
+[00:08:17.017] Browser ERROR   AI error: {}
+[00:09:04.993] Browser ERROR   AI error: {}
+[00:10:05.055] Browser ERROR   AI error: {}
+[00:10:08.304] Browser ERROR   AI error: {}
+[00:10:08.304] Browser ERROR   AI error: {}
+[00:10:08.979] Browser ERROR   AI error: {}
+[00:10:09.958] Browser ERROR   AI error: {}
+[00:10:11.999] Browser ERROR   AI error: {}
+[00:10:12.993] Browser ERROR   AI error: {}
+[00:10:15.200] Browser ERROR   AI error: {}
+[00:10:15.998] Browser ERROR   AI error: {}

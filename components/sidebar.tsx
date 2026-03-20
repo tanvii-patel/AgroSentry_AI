@@ -163,7 +163,7 @@ export const SidebarLink = ({
   className?: string;
 }) => {
   const { open, animate } = useSidebar();
-
+  
   return (
     <div
       onClick={link.onClick}
